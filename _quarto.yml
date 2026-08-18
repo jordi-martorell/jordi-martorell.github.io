@@ -8,7 +8,7 @@ project:
 website:
   title: "Jordi Martorell"
   description: "Researcher on Cognitive Neuroscience of Language"
-  site-url: "https://jordimartorell.github.io"
+  site-url: "https://jordi-martorell.github.io"
 
   navbar:
     left:

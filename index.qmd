@@ -18,10 +18,12 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: "https://www.linkedin.com/in/jordi-martorell-244359106/"
-
     - icon: journal-bookmark
       text: ResearchGate
       href: "https://www.researchgate.net/profile/Jordi-Martorell?ev=hdr_xprf"
+    - icon: orcid
+      text: ORCID
+      href: "https://orcid.org/0000-0001-8073-7034"  
 ---
 
 <!--
