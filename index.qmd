@@ -33,9 +33,11 @@ about:
   to switch templates (jolla, solana, marquee, broadside are other options).
 -->
 
-**Postdoctoral researcher · Aix-Marseille Université, LPL & ILCB**
+## Research profile
 
-Cognitive neuroscientist working on the electrophysiology of language comprehension and production.
+Cognitive neuroscientist investigating neural mechanisms of language comprehension and production using electrophysiological methods and advanced data analyes. Currently as a postdoc with Kristof Strijkers at Aix-Marseille Université, LPL & ILCB.
+
+**If you are interested in collaborating, please get in touch!**
 
 ## Research interests
 
@@ -47,7 +49,7 @@ Cognitive neuroscientist working on the electrophysiology of language comprehens
 
 ## Education
 
-- Phd *Cognitive Neuroscience*, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)
+- PhD *Cognitive Neuroscience*, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)
 
 - MSc *Cognitive Neuroscience of Language*, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)
 
@@ -63,7 +65,7 @@ Cognitive neuroscientist working on the electrophysiology of language comprehens
 
 - Visiting researcher at Max Planck Institute for Human Cognitive and Brain Sciences, 2021 - 2022
 
-- Predoctoral researcher at Basque Center on Cognition, Brain and Language (BCBL), 2017 - 2024
+- Predoctoral researcher at Basque Center on Cognition, Brain and Language (BCBL), 2017 - 2024 
 
 
 
