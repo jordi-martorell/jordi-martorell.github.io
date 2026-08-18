@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Low-frequency neural responses synchronize to distinct structural rather than lexical features during sentence comprehension.  Martorell, J., Mancini, S., Paz-Alonso, P.M., Carreiras, M. & Molinaro, N. (2026) — bioRxiv, DOI\nBridging the neural synchronization to linguistic structures and natural speech comprehension.  Martorell, J., Di Liberto, G.M., Molinaro, N. & Meyer, L. (2026) — bioRxiv, DOI\nNeural encoding of melodic expectations in music across EEG frequency bands.  Galeano-Otálvaro, J-D., Martorell, J., Meyer L., & Titone, L. (2024) — European Journal of Neuroscience, DOI\nWhen Linguistic Dogma Rejects a Neuroscientific Hypothesis.  Lo, C. W., Henke, L., Martorell, J., & Meyer, L., (2023) — Nature Reviews Neuroscience 24(11), 725-725. DOI\nSentence processing: How words generate syntactic structures in the brain.  Martorell, J., Morucci, P., Mancini, S., & Molinaro, N. (2023) — In Grimaldi, M., Brattico, E., Shtyrov, Y. (eds) Language Electrified: Principles, Methods, and Future Perspectives of Investigation, pp. 551-579. New York, NY: Springer US.  DOI\nElliot Murphy, The oscillatory nature of language. Cambridge: Cambridge University Press, 2020. Pp. xiii+ 321.  Martorell, J. (2021) — Journal of Linguistics 57 (2), 453-457. DOI\nMerging generative linguistics and psycholinguistics.  Martorell, J. (2018) — Frontiers in Psychology, 9, 2283., DOI"
+  },
+  {
+    "objectID": "projects/sample-project.html",
+    "href": "projects/sample-project.html",
+    "title": "[ REPLACE: Project Name ]",
+    "section": "",
+    "text": "← Back to all projects\n[ REPLACE: Full description of the project. What problem does it solve? What methods or tools did you use? What was the outcome or impact? Feel free to add more sections, images (just drop an image file next to this one and reference it with standard Markdown ![](image.png)), or a link to a live demo. ]\nView repository →\nLive demo →"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jordi Martorell",
+    "section": "",
+    "text": "Postdoctoral researcher · Aix-Marseille Université, LPL & ILCB\nCognitive neuroscientist working on the electrophysiology of language comprehension and production."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Jordi Martorell",
+    "section": "Research interests",
+    "text": "Research interests\n\nElectrophysiology (EEG, MEG, iEEG)\nLanguage comprehension & production\nSyntax processing\nSpeech processing\nAdvanced methods"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Jordi Martorell",
+    "section": "Education",
+    "text": "Education\n\nPhd Cognitive Neuroscience, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)\nMSc Cognitive Neuroscience of Language, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)\nMA Cognitive Science and Language, Universitat de Barcelona (UB)\nBA Catalan Language and Literature, Universitat Autònoma de Barcelona (UAB)"
+  },
+  {
+    "objectID": "index.html#research-experience",
+    "href": "index.html#research-experience",
+    "title": "Jordi Martorell",
+    "section": "Research experience",
+    "text": "Research experience\n\nPostdoctoral researcher at Aix-Marseille Université, LPL & ILCB, 2024 - present\nVisiting researcher at Trinity College Dublin, 2022\nVisiting researcher at Max Planck Institute for Human Cognitive and Brain Sciences, 2021 - 2022\nPredoctoral researcher at Basque Center on Cognition, Brain and Language (BCBL), 2017 - 2024"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "[ REPLACE: Project Name ]\n[ REPLACE: One or two sentence description of what this project does and why it matters. ]\nDetails · Repo\n\n\n[ REPLACE: Second Project Name ]\n[ REPLACE: Short description. ]\nRepo\n\n\n[ REPLACE: Third Project Name ]\n[ REPLACE: Short description. ]\nLive demo"
+  }
+]

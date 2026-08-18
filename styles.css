@@ -1,0 +1,18 @@
+/* Small overrides on top of the "flatly"/"darkly" Bootswatch themes.
+   Delete or edit any of this — it's optional polish, not required. */
+
+.project-card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-bottom: 4px;
+}
+
+.project-card h3 {
+  margin-top: 0;
+}
+
+/* Give the about-page bio text a comfortable reading width */
+.about-entity .about-description {
+  max-width: 120ch;
+}
