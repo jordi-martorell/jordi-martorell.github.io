@@ -1,0 +1,46 @@
+---
+title: "Publications"
+---
+
+<!--
+  Plain Markdown list, grouped by year. Copy a "**Title**" block to add a
+  new entry. If you later want automatic citation formatting from a .bib
+  file, ask — Quarto supports that too, but this manual format is simpler
+  to maintain for most personal sites.
+-->
+
+**Low-frequency neural responses synchronize to distinct structural rather than lexical features during sentence comprehension. **
+Martorell, J., Mancini, S., Paz-Alonso, P.M., Carreiras, M. & Molinaro, N. (2026) — *bioRxiv*, 
+[DOI](https://doi.org/10.64898/2026.08.10.743974)
+
+**Bridging the neural synchronization to linguistic structures and natural speech comprehension. **
+Martorell, J., Di Liberto, G.M., Molinaro, N. & Meyer, L. (2026) — *bioRxiv*, 
+[DOI](https://doi.org/10.64898/2026.03.23.713668)
+
+**Neural encoding of melodic expectations in music across EEG frequency bands. **
+Galeano-Otálvaro, J-D., Martorell, J., Meyer L., & Titone, L. (2024) — *European Journal of Neuroscience*, 
+[DOI](https://doi.org/10.1111/ejn.16581)
+
+**When Linguistic Dogma Rejects a Neuroscientific Hypothesis. **
+Lo, C. W., Henke, L., Martorell, J., & Meyer, L., (2023) — *Nature Reviews Neuroscience 24(11), 725-725.* 
+[DOI](https://doi.org/10.1038/s41583-023-00738-1)
+
+**Sentence processing: How words generate syntactic structures in the brain. **
+Martorell, J., Morucci, P., Mancini, S., & Molinaro, N. (2023) — *In Grimaldi, M., Brattico, E., Shtyrov, Y. (eds) Language Electrified: Principles, Methods,
+and Future Perspectives of Investigation, pp. 551-579. New York, NY: Springer US. * 
+[DOI](https://doi.org/10.1007/978-1-0716-3263-5_17)
+
+**Elliot Murphy, The oscillatory nature of language. Cambridge: Cambridge University Press, 2020. Pp. xiii+ 321. **
+Martorell, J. (2021) — *Journal of Linguistics 57 (2), 453-457.*
+[DOI](https://doi.org/10.1017/S0022226721000074)
+
+**Merging generative linguistics and psycholinguistics. **
+Martorell, J. (2018) — *Frontiers in Psychology, 9, 2283.*, 
+[DOI](https://doi.org/10.3389/fpsyg.2018.02283)
+
+
+<!--
+# template:
+# ## 2025
+#[PDF](#) · [DOI](#) · [Code](#)
+-->

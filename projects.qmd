@@ -1,0 +1,41 @@
+---
+title: "Projects"
+---
+
+<!--
+  Uses Quarto's built-in 12-column grid (.grid / .g-col-*) so cards lay out
+  responsively without any custom layout code. Copy one ::: {.g-col-12
+  .g-col-md-6 .project-card} ... ::: block per project.
+
+  Link each card either to an external URL (e.g. a GitHub repo) or to a
+  local subpage — see projects/sample-project.qmd for the subpage template,
+  and README.md for how to add a new one.
+-->
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+### [ REPLACE: Project Name ]
+
+[ REPLACE: One or two sentence description of what this project does and why it matters. ]
+
+[Details](projects/sample-project.qmd) · [Repo](#)
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+### [ REPLACE: Second Project Name ]
+
+[ REPLACE: Short description. ]
+
+[Repo](#)
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+### [ REPLACE: Third Project Name ]
+
+[ REPLACE: Short description. ]
+
+[Live demo](#)
+:::
+
+:::

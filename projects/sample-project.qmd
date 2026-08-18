@@ -1,0 +1,26 @@
+---
+title: "[ REPLACE: Project Name ]"
+subtitle: "[ REPLACE: Year(s) active ] · [ REPLACE: role, e.g. \"Lead developer\" or \"Collaborator\" ]"
+---
+
+<!--
+  PROJECT SUBPAGE TEMPLATE — the pattern for giving a project its own page.
+
+  To add a new project page:
+    1. Duplicate this file, e.g. projects/my-new-project.qmd
+    2. Edit the [ REPLACE ] text and the title/subtitle above
+    3. Link to it from projects.qmd
+  Quarto automatically handles the URL and navbar — no path juggling needed
+  (unlike the plain-HTML version, you don't need "../" links here).
+-->
+
+[← Back to all projects](../projects.qmd)
+
+[ REPLACE: Full description of the project. What problem does it solve?
+What methods or tools did you use? What was the outcome or impact? Feel
+free to add more sections, images (just drop an image file next to this
+one and reference it with standard Markdown `![](image.png)`), or a link
+to a live demo. ]
+
+[View repository →](#)\
+[Live demo →](#)

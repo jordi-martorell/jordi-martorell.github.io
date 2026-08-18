@@ -1,0 +1,94 @@
+---
+title: "Jordi Martorell"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 12em   # smaller = smaller photo; try 8em–15em to taste
+  links:
+    - icon: envelope
+      text: Email
+      href: "jrdmartorell@gmail.com"
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: "https://scholar.google.com/citations?user=ILqbatgAAAAJ&hl=en"
+    #- icon: github
+     # text: GitHub
+     # href: "https://github.com/[ REPLACE ]"
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/jordi-martorell-244359106/"
+
+    - icon: journal-bookmark
+      text: ResearchGate
+      href: "https://www.researchgate.net/profile/Jordi-Martorell?ev=hdr_xprf"
+---
+
+<!--
+  This is a Quarto "about page" — the template above (trestles) handles the
+  photo + name + link-icon layout automatically. Everything you write below
+  becomes the page body. See README.md for how to add a real photo and how
+  to switch templates (jolla, solana, marquee, broadside are other options).
+-->
+
+**Postdoctoral researcher · Aix-Marseille Université, LPL & ILCB**
+
+Cognitive neuroscientist working on the electrophysiology of language comprehension and production.
+
+## Research interests
+
+- Electrophysiology (EEG, MEG, iEEG)
+- Language comprehension & production
+- Syntax processing
+- Speech processing
+- Advanced methods
+
+## Education
+
+- Phd *Cognitive Neuroscience*, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)
+
+- MSc *Cognitive Neuroscience of Language*, Basque Center on Cognition, Brain and Language (BCBL) & Universidad del País Vasco (UPV/EHU)
+
+- MA *Cognitive Science and Language*, Universitat de Barcelona (UB)
+
+- BA *Catalan Language and Literature*, Universitat Autònoma de Barcelona (UAB)
+
+## Research experience
+
+- Postdoctoral researcher at Aix-Marseille Université, LPL & ILCB, 2024 - present
+
+- Visiting researcher at Trinity College Dublin, 2022
+
+- Visiting researcher at Max Planck Institute for Human Cognitive and Brain Sciences, 2021 - 2022
+
+- Predoctoral researcher at Basque Center on Cognition, Brain and Language (BCBL), 2017 - 2024
+
+
+
+
+<!--
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Education
+
+**[ REPLACE: Degree, e.g. PhD in Biology ]**\
+[ REPLACE: Institution ], [ REPLACE: Year ]
+
+**[ REPLACE: Degree ]**\
+[ REPLACE: Institution ], [ REPLACE: Year ]
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Research Experience
+
+**[ REPLACE: Role, e.g. Postdoctoral Researcher ]**\
+[ REPLACE: Institution/Lab ], [ REPLACE: Years ]\
+[ REPLACE: one-line description of what you worked on ]
+
+**[ REPLACE: Role ]**\
+[ REPLACE: Institution/Lab ], [ REPLACE: Years ]
+:::
+
+:::
+-->
