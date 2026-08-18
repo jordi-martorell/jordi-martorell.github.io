@@ -14,5 +14,5 @@
 
 /* Give the about-page bio text a comfortable reading width */
 .about-entity .about-description {
-  max-width: 120ch;
+  max-width: 140ch;
 }
